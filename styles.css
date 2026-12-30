@@ -9,3 +9,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 
 .contact-links{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
 .contact-links .contact-link{margin-top:20px}
+
+/* Technical skills */
+.skills-section{padding-top:100px;padding-bottom:105px}
+.skills-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.skill-group{position:relative;padding:25px 25px 26px 0;border-bottom:1px solid var(--line);min-height:155px}
+.skill-group:nth-child(odd){border-right:1px solid var(--line)}
+.skill-group:nth-child(even){padding-left:28px}
+.skill-number{color:var(--blue);font-size:9px;font-weight:700;letter-spacing:.13em}
+.skill-group h3{font-size:19px;font-weight:600;margin:13px 0 8px}
+.skill-group p{font-size:12px;line-height:1.7;margin:0;color:#4f565c}
+.skill-group .skill-detail{color:#858a8d;font-size:11px;margin-top:4px}
+.skills-note{font-size:10px;line-height:1.7;color:#858a8d;margin:20px 0 0}
+@media(max-width:760px){.skills-section{padding-top:75px;padding-bottom:75px}.skills-grid{grid-template-columns:1fr}.skill-group,.skill-group:nth-child(even){padding:22px 0;min-height:0;border-right:0}}
