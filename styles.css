@@ -141,3 +141,30 @@ button.contact-link.copy-email:hover{color:#91a8ff}
     font-size: clamp(44px, 13vw, 54px);
   }
 }
+
+
+/* Desktop polish: preserve project artwork and balance the main layout. */
+@media (min-width: 981px) {
+  .hero {
+    column-gap: clamp(48px, 6vw, 84px);
+  }
+
+  .hero-side {
+    width: min(100%, 320px);
+  }
+
+  .project-art.image-art {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .project-art.image-art img {
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .projects {
+    column-gap: 32px;
+    row-gap: 52px;
+  }
+}
