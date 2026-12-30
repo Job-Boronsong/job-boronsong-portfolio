@@ -7,12 +7,25 @@ toggle?.addEventListener('click', () => {
   toggle.textContent = open ? 'Close' : 'Menu';
 });
 
+const closeNavigation = () => {
+  navigation?.classList.remove('open');
+  toggle?.setAttribute('aria-expanded', 'false');
+  if (toggle) toggle.textContent = 'Menu';
+};
+
 navigation?.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    navigation.classList.remove('open');
-    toggle?.setAttribute('aria-expanded', 'false');
-    if (toggle) toggle.textContent = 'Menu';
-  });
+  link.addEventListener('click', closeNavigation);
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && navigation?.classList.contains('open')) {
+    closeNavigation();
+    toggle?.focus();
+  }
+});
+
+window.matchMedia('(min-width: 761px)').addEventListener('change', (event) => {
+  if (event.matches) closeNavigation();
 });
 
 document.querySelector('#year').textContent = String(new Date().getFullYear());
