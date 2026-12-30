@@ -168,3 +168,66 @@ button.contact-link.copy-email:hover{color:#91a8ff}
     row-gap: 52px;
   }
 }
+
+
+/* Readability refinement: increase supporting text while preserving the minimalist layout. */
+.body-copy,
+.section-note,
+.project-copy,
+.focus-items p,
+.contact-copy {
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.intro {
+  font-size: 16px;
+}
+
+.navigation {
+  font-size: 12px;
+}
+
+.project-type {
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.project-link,
+.project-status {
+  font-size: 11px;
+}
+
+.kicker,
+.eyebrow {
+  font-size: 10px;
+}
+
+.skill-group p {
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.skill-group .skill-detail,
+.skills-note {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.contact-link {
+  font-size: 14px;
+}
+
+@media (max-width: 760px) {
+  .body-copy,
+  .section-note,
+  .project-copy,
+  .focus-items p,
+  .contact-copy {
+    font-size: 14px;
+  }
+
+  .project-type {
+    font-size: 10px;
+  }
+}
