@@ -22,3 +22,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 .skill-group .skill-detail{color:#858a8d;font-size:11px;margin-top:4px}
 .skills-note{font-size:10px;line-height:1.7;color:#858a8d;margin:20px 0 0}
 @media(max-width:760px){.skills-section{padding-top:75px;padding-bottom:75px}.skills-grid{grid-template-columns:1fr}.skill-group,.skill-group:nth-child(even){padding:22px 0;min-height:0;border-right:0}}
+
+/* Profile portrait */
+.hero-side{width:min(100%,340px);height:auto;justify-self:end;display:block}
+.portrait-frame{position:relative;width:100%;aspect-ratio:4/5;padding:10px;border:1px solid #d6d5cf;background:#eeede7}
+.profile-portrait{display:block;width:100%;height:100%;object-fit:cover;object-position:center 28%;filter:saturate(.94); }
+.portrait-caption{position:absolute;right:10px;bottom:10px;background:var(--ink);color:#fff;padding:10px 12px;font-size:8px;font-weight:700;letter-spacing:.12em}
+@media(max-width:760px){.hero-side{display:block;width:min(68%,270px);margin:48px auto 0}.portrait-frame{padding:7px}.portrait-caption{right:7px;bottom:7px;font-size:7px;padding:8px 9px}}
