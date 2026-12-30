@@ -41,3 +41,7 @@ button.contact-link.copy-email:hover{color:#91a8ff}
   .contact-links{flex-wrap:nowrap;gap:12px 28px}
   .contact-links .contact-link{white-space:nowrap}
 }
+
+.image-art{background:#0b1b38}
+.image-art img{width:100%;height:100%;object-fit:cover;display:block}
+.image-art .art-label{z-index:1;background:#f5f4f0e8;padding:7px 9px;border-radius:3px;left:14px;top:14px}
