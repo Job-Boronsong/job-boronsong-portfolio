@@ -29,3 +29,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 .profile-portrait{display:block;width:100%;height:100%;object-fit:cover;object-position:center 28%;filter:saturate(.94); }
 .portrait-caption{position:absolute;right:10px;bottom:10px;background:var(--ink);color:#fff;padding:10px 12px;font-size:8px;font-weight:700;letter-spacing:.12em}
 @media(max-width:760px){.hero-side{display:block;width:min(68%,270px);margin:48px auto 0}.portrait-frame{padding:7px}.portrait-caption{right:7px;bottom:7px;font-size:7px;padding:8px 9px}}
+
+
+/* Copy email action */
+button.contact-link.copy-email{font-family:Tahoma,sans-serif;background:transparent;color:inherit;border:0;border-bottom:1px solid #676b72;padding:0 0 10px;cursor:pointer}
+button.contact-link.copy-email:hover{color:#91a8ff}
+.copy-feedback{display:block;flex-basis:100%;min-height:1em;color:#a7c7ad;font-size:11px;margin-top:2px}
