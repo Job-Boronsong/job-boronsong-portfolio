@@ -16,3 +16,29 @@ navigation?.querySelectorAll('a').forEach((link) => {
 });
 
 document.querySelector('#year').textContent = String(new Date().getFullYear());
+
+const copyEmailButton = document.querySelector('#copy-email');
+const copyFeedback = document.querySelector('#copy-feedback');
+
+copyEmailButton?.addEventListener('click', async () => {
+  const email = copyEmailButton.dataset.email;
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(email);
+    } else {
+      const field = document.createElement('textarea');
+      field.value = email;
+      field.setAttribute('readonly', '');
+      field.style.position = 'absolute';
+      field.style.left = '-9999px';
+      document.body.appendChild(field);
+      field.select();
+      const copied = document.execCommand('copy');
+      field.remove();
+      if (!copied) throw new Error('Copy command unavailable');
+    }
+    copyFeedback.textContent = 'Email address copied.';
+  } catch {
+    copyFeedback.textContent = 'Please copy this address: ' + email;
+  }
+});
