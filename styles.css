@@ -101,3 +101,43 @@ button.contact-link.copy-email:hover{color:#91a8ff}
     object-fit: contain;
   }
 }
+
+
+/* Small-phone refinements */
+@media (max-width: 420px) {
+  .wrap {
+    width: calc(100% - 32px);
+  }
+
+  .site-header {
+    padding-inline: 16px;
+  }
+
+  .hero {
+    padding-top: 68px;
+    padding-bottom: 88px;
+  }
+
+  .hero .actions {
+    flex-wrap: wrap;
+    gap: 16px 20px;
+  }
+
+  .hero-side {
+    width: min(76%, 250px);
+    margin-top: 38px;
+  }
+
+  .hero-foot {
+    bottom: 22px;
+    gap: 12px;
+  }
+
+  .hero-foot span {
+    max-width: 48%;
+  }
+
+  .contact-section h2 {
+    font-size: clamp(44px, 13vw, 54px);
+  }
+}
