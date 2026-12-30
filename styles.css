@@ -34,4 +34,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 /* Copy email action */
 button.contact-link.copy-email{font-family:Tahoma,sans-serif;background:transparent;color:inherit;border:0;border-bottom:1px solid #676b72;padding:0 0 10px;cursor:pointer}
 button.contact-link.copy-email:hover{color:#91a8ff}
-.copy-feedback{display:block;flex-basis:100%;min-height:1em;color:#a7c7ad;font-size:11px;margin-top:2px}
+.copy-feedback{display:inline-block;flex-basis:auto;min-height:1em;color:#a7c7ad;font-size:11px;margin-top:20px}
+
+
+@media(min-width:761px){
+  .contact-links{flex-wrap:nowrap;gap:12px 28px}
+  .contact-links .contact-link{white-space:nowrap}
+}
