@@ -62,3 +62,42 @@ button.contact-link.copy-email:hover{color:#91a8ff}
     object-position: center;
   }
 }
+
+
+/* Tablet layout: give navigation and hero columns room to breathe. */
+@media (min-width: 761px) and (max-width: 980px) {
+  .site-header {
+    padding-inline: 24px;
+  }
+
+  .navigation {
+    gap: 16px;
+    font-size: 10px;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 0.72fr);
+    column-gap: 28px;
+  }
+
+  .hero-side {
+    width: min(100%, 290px);
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 6.2vw, 64px);
+  }
+
+  .projects {
+    gap: 40px 20px;
+  }
+
+  .project-art.image-art {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .project-art.image-art img {
+    object-fit: contain;
+  }
+}
