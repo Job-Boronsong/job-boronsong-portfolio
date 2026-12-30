@@ -45,3 +45,20 @@ button.contact-link.copy-email:hover{color:#91a8ff}
 .image-art{background:#0b1b38}
 .image-art img{width:100%;height:100%;object-fit:cover;display:block}
 .image-art .art-label{z-index:1;background:#f5f4f0e8;padding:7px 9px;border-radius:3px;left:14px;top:14px}
+
+
+/* Keep complete project artwork visible on narrow screens. */
+@media (max-width: 760px) {
+  .project-art.image-art {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #0b1b38;
+  }
+
+  .project-art.image-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
